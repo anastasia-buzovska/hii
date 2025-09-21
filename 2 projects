@@ -1,0 +1,70 @@
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+    int seconds;
+    cout << " Enter number of seconds: ";
+    cin >> seconds;
+
+    int hours = seconds / 3600;
+    int minutes = (seconds % 3600) / 60;
+    int remaining_seconds = seconds % 60;
+
+    cout << hours << " hour " << minutes << " min " << remaining_seconds << " sec " << endl;
+
+    // друге завдання
+
+    double amount;
+    cout << " Enter the amount: ";
+    cin >> amount;
+
+    int hryven = (int)amount;
+    int kopiyok = (int)((amount - hryven) * 100);
+
+    cout << hryven << " UAH. " << kopiyok << " kop." << endl;
+    
+        return 0;
+    }
+
+// третє та четверте я зробила як інший проект бо у першому вже є "min"
+
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+    double distance;
+    double time_input; 
+
+    cout << "Running speed calculation." << endl;
+    cout << "Enter distance (meters) = ";
+    cin >> distance;
+
+    cout << "Enter time (min.sec) = ";
+    cin >> time_input;
+
+    int minutes = (int)time_input;
+    int seconds = (int)((time_input - minutes) * 100 + 0.5);
+
+    int total_seconds = minutes * 60 + seconds;
+
+    double speed_kmh = (distance / 1000) / (total_seconds / 3600.0);
+
+    cout << "Distance: " << distance << " m." << endl;
+    cout << "Time: " << minutes << " min " << seconds << " sec = " << total_seconds << " sec." << endl;
+    cout << "You ran at a speed of " << speed_kmh << " km/h." << endl;
+
+    // четверте завдання
+
+        int days;
+        cout << "Enter the number of days: ";
+        cin >> days;
+
+        int weeks = days / 7;
+        int remaining_days = days % 7;
+
+        cout << days << " days = " << weeks << " weeks and " << remaining_days << " days." << endl;
+
+    return 0;
+}
